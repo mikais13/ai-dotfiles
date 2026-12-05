@@ -6,6 +6,7 @@
 4. **Simple First**: Write the obvious solution, optimize only if needed or instructed - *KISS (Keep it simple stupid)*
 5. **Delete Aggressively**: Less code = fewer bugs
 6. **Semantic Naming**: Prefer to name variables, parameters, and API endpoints with verbose, self-documenting names that optimise for comprehension by both humans and LLMs, not brevity (e.g. `wait_until_obs_is_saved=true` vs `wait=true`)
+7. **Sparse Comments**: Use inline comments (not doc comments such as JSDoc on functions and classes) only where the code cannot show the reason or is not clear by itself. Explain why, not what. If repository standards say otherwise, follow them
 
 # Writing Guidelines
 
